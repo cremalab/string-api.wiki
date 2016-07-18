@@ -22,16 +22,7 @@ const setActivityType = {
   params: {
     activity_type: 'eat'
   },
-  action: 'string:type'
-}
-
-const setActivityType = {
-  text: 'Eat',
-  userId: 1,
-  params: {
-    activity_type: 'eat'
-  },
-  action: 'string:type'
+  action: 'string:set_activity_type'
 }
 
 const setPartyType = {
@@ -40,7 +31,7 @@ const setPartyType = {
   param: {
     party_type: 'date'
   },
-  action: 'string:party_type'
+  action: 'string:set_party_type'
 }
 
 const getLocationSuggestions = {
