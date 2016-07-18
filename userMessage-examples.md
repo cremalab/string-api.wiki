@@ -1,15 +1,4 @@
 ```js
-
-const rejectSuggestion = {
-  text: 'No',
-  userId: 1,
-  params: {
-    location_id: '5745e1127f81d20300bcc25c'
-  },
-  action: 'string:start'
-}
-
-
 const start = {
   text: 'I am bored',
   userId: 1,
@@ -41,6 +30,15 @@ const getLocationSuggestions = {
     activity_type: 'eat' // optional: will override current activity type if there is one
   },
   action: 'string:get_location_suggestions'
+}
+
+const rejectSuggestion = {
+  text: 'No',
+  userId: 1,
+  params: {
+    location_id: '5745e1127f81d20300bcc25c'
+  },
+  action: 'string:reject_suggestion'
 }
 
 const findLocation = {
