@@ -1,4 +1,5 @@
 ```js
+
 const rejectSuggestion = {
   text: 'No',
   userId: 1,
@@ -6,17 +7,44 @@ const rejectSuggestion = {
     paramName: 'location_id',
     paramValue: '5745e1127f81d20300bcc25c'
   },
-  action: 'string:reject_location_suggestion'
+  action: 'string:start'
 }
 
-const acceptSuggestion = {
-  text: 'Yes',
+
+const start = {
+  text: 'I am bored',
+  userId: 1,
+  action: 'string:start'
+}
+
+const setActivityType = {
+  text: 'Eat',
   userId: 1,
   responseOption: {
-    paramName: 'location_id',
-    paramValue: '5745e1127f81d20300bcc25c'
+    paramName: 'activity_type',
+    paramValue: 'eat'
   },
-  action: 'string:accept_location_suggestion'
+  action: 'string:type'
+}
+
+const setActivityType = {
+  text: 'Eat',
+  userId: 1,
+  responseOption: {
+    paramName: 'activity_type',
+    paramValue: 'eat'
+  },
+  action: 'string:type'
+}
+
+const setPartyType = {
+  text: 'Date',
+  userId: 1,
+  responseOption: {
+    paramName: 'party_type',
+    paramValue: 'date'
+  },
+  action: 'string:party_type'
 }
 
 const getLocationSuggestions = {
