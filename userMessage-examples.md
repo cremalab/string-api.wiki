@@ -3,9 +3,8 @@
 const rejectSuggestion = {
   text: 'No',
   userId: 1,
-  responseOption: {
-    paramName: 'location_id',
-    paramValue: '5745e1127f81d20300bcc25c'
+  params: {
+    location_id: '5745e1127f81d20300bcc25c'
   },
   action: 'string:start'
 }
@@ -20,9 +19,8 @@ const start = {
 const setActivityType = {
   text: 'Eat',
   userId: 1,
-  responseOption: {
-    paramName: 'activity_type',
-    paramValue: 'eat'
+  params: {
+    activity_type: 'eat'
   },
   action: 'string:type'
 }
@@ -30,9 +28,8 @@ const setActivityType = {
 const setActivityType = {
   text: 'Eat',
   userId: 1,
-  responseOption: {
-    paramName: 'activity_type',
-    paramValue: 'eat'
+  params: {
+    activity_type: 'eat'
   },
   action: 'string:type'
 }
@@ -40,9 +37,8 @@ const setActivityType = {
 const setPartyType = {
   text: 'Date',
   userId: 1,
-  responseOption: {
-    paramName: 'party_type',
-    paramValue: 'date'
+  param: {
+    party_type: 'date'
   },
   action: 'string:party_type'
 }
@@ -50,9 +46,8 @@ const setPartyType = {
 const getLocationSuggestions = {
   text: 'Whatever',
   userId: 1,
-  responseOption: { // optional: will override current activity type if there is one
-    paramName: 'activity_type',
-    paramValue: 'eat'
+  params: { 
+    activity_type: 'eat' // optional: will override current activity type if there is one
   },
   action: 'string:get_location_suggestions'
 }
